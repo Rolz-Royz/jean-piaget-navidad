@@ -1,0 +1,17 @@
+{
+  "detector": {
+    "ignoreRules": [],
+    "ignoreFiles": [],
+    "ignoreValues": [
+      {
+        "rule": "gradient-text",
+        "value": "*",
+        "files": [
+          "jean-piaget-navidad/index.html"
+        ],
+        "createdAt": "2026-12-03T16:45:41.120Z",
+        "reason": "Claude: gold-foil shimmer on 'Feliz Navidad' and the year is the festive effect the user asked for"
+      }
+    ]
+  }
+}
