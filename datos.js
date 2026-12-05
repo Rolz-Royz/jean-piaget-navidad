@@ -28,5 +28,6 @@ window.CARTA = {
   // Mensaje del colegio en el cierre
   colegio: "La comunidad del Colegio Jean Piaget de San Francisco les desea una Navidad llena de paz, amor y unión.",
 
-  credito: "Fotografía y video · REGO Agency"   // déjalo "" para ocultarlo
+  credito: "Fotografía y video · REGO Agency",   // déjalo "" para ocultarlo
+  creditoUrl: "https://regoagency.com/"          // "REGO Agency" lleva a nuestra página principal
 };
